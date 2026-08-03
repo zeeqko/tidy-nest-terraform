@@ -1,0 +1,13 @@
+# Local terraform state and workspace files
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files may contain account-specific values
+terraform.tfvars
+*.auto.tfvars
+
+# Plan output files
+*.tfplan

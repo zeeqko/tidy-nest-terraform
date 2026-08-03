@@ -1,0 +1,6 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is gitignored.
+cloudflare_account_id = "your-32-char-account-id"
+
+# Optional overrides:
+# item_images_bucket_name = "organizing-app-item-images"
+# r2_location             = "APAC"
